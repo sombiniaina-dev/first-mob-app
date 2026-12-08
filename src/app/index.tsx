@@ -7,14 +7,10 @@ import { SafeAreaView } from "react-native-safe-area-context";
 export default function Index() {
   return (
     <SafeAreaView style={styles.background}>
-        <View style={styles.console}>
-           <View style={{ display: "flex" }}>
-          <GameScreen />
-        </View>
+      <View style={styles.console}>
+        <GameScreen />
         <View style={styles.controls}>
           <DirectionButton />
-        </View>
-        <View>
           <ABButton />
         </View>
       </View>
@@ -30,7 +26,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   console: {
-    height: "95%",
+    height: "80%",
     maxWidth: 350,
     aspectRatio: 300 / 480,
     backgroundColor: "#fff",

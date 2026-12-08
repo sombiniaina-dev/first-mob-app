@@ -2,9 +2,12 @@ import { StyleSheet, View } from "react-native";
 
 const style = StyleSheet.create({
     screen: {
-        width : "95%",
-        height : 300,
-        backgroundColor : "#e0cfcf",
+        backgroundColor : "#e8e8e8",
+        flex: 1,
+        alignItems: "center",
+        justifyContent: "center",
+        borderRadius: 5,
+        width: "85%",
     }
 })
 
